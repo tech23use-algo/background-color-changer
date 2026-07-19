@@ -2,6 +2,10 @@
 
 A beginner Javascript project which changes the background color when a button is clicked.
 
+## Live Demo
+
+https://tech23use-algo.github.io/background-color-changer/
+
 ## Technologies used
 - HTML
 - CSS
